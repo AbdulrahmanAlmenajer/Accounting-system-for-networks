@@ -1,0 +1,28 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ruff_cache/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local runtime SQLite databases and backups (data/defaults.json remains tracked)
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+backups/
+
+# Environment & OS metadata
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+PLAN.md
